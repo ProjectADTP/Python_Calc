@@ -1,30 +1,23 @@
-def enter_numbers():
+def get_number():
     print("Введите первое целое число", end=": ")
     try:
-        first = int(input())
+        number = int(input())
     except ValueError:
         print("Ошибка! Необходимо ввести целое число")
         exit()
 
-    print("Введите второе целое число", end=": ")
-    try:
-        second = int(input())
-    except ValueError:
-        print("Ошибка! Необходимо ввести целое число")
-        exit()
+    return number
 
-    return first, second
-
-first_number, second_number = enter_numbers()
+first_number, second_number = get_number(), get_number()
 print("Результата сложения чисел: ", first_number + second_number, end = "\n\n")
 
-first_number, second_number = enter_numbers()
+first_number, second_number = get_number(), get_number()
 print("Результата вычитания чисел: ", first_number - second_number, end = "\n\n")
 
-first_number, second_number = enter_numbers()
+first_number, second_number = get_number(), get_number()
 print("Результата умножения чисел: ", first_number * second_number, end = "\n\n")
 
-first_number, second_number = enter_numbers()
+first_number, second_number = get_number(), get_number()
 
 try:
     result = first_number / second_number
